@@ -1,0 +1,655 @@
+{
+  "users": [
+    {
+      "id": "usr_demo_patient_ananya",
+      "email": "ananya.demo@rehabmate.example",
+      "passwordHash": "22999ff108ba5caf966c785bb2873aa6:c39694eb5b377d2a855cd8fffdd69223c11750343f362123ccf09a8c55ed155070cf10bdb28ab59652d10504f1af33fb1c40dabca773a4964686859afebea532",
+      "role": "patient",
+      "fullName": "Ananya Kumar",
+      "emailVerified": true,
+      "avatarUrl": "/src/assets/images/avatar_patient_ananya_1795673789461.jpg",
+      "isDemo": true,
+      "createdAt": "2026-11-16T06:25:03.968Z"
+    },
+    {
+      "id": "usr_demo_doctor_kavitha",
+      "email": "dr.kavitha.demo@rehabmate.example",
+      "passwordHash": "22999ff108ba5caf966c785bb2873aa6:c39694eb5b377d2a855cd8fffdd69223c11750343f362123ccf09a8c55ed155070cf10bdb28ab59652d10504f1af33fb1c40dabca773a4964686859afebea532",
+      "role": "doctor",
+      "fullName": "Dr. Kavitha Raman (Demo Clinician)",
+      "emailVerified": true,
+      "avatarUrl": "/src/assets/images/avatar_doctor_demo_1795673790052.jpg",
+      "isDemo": true,
+      "createdAt": "2026-11-11T06:25:03.968Z"
+    },
+    {
+      "id": "usr_demo_caregiver_priya",
+      "email": "priya.demo@rehabmate.example",
+      "passwordHash": "22999ff108ba5caf966c785bb2873aa6:c39694eb5b377d2a855cd8fffdd69223c11750343f362123ccf09a8c55ed155070cf10bdb28ab59652d10504f1af33fb1c40dabca773a4964686859afebea532",
+      "role": "caregiver",
+      "fullName": "Priya Kumar (Demo Caregiver)",
+      "emailVerified": true,
+      "isDemo": true,
+      "createdAt": "2026-11-16T06:25:03.968Z"
+    }
+  ],
+  "patientProfiles": [
+    {
+      "id": "pat_demo_rh_001",
+      "userId": "usr_demo_patient_ananya",
+      "patientCode": "RH-DEMO-001",
+      "fullName": "Ananya Kumar",
+      "age": 28,
+      "dob": "1998-04-14",
+      "gender": "Female",
+      "phone": "+91 98400 00001 (Demo)",
+      "email": "ananya.demo@rehabmate.example",
+      "address": "Demo Address, Chennai, Tamil Nadu",
+      "emergencyContact": "Priya Kumar (Sister) · +91 98400 00002 (Demo)",
+      "medicalConditions": "Finger stiffness and reduced finger mobility (FICTIONAL HACKATHON DEMO DATA).",
+      "previousSurgeries": "None recorded in demo profile.",
+      "allergies": "None reported in demo profile.",
+      "currentMedications": "None prescribed in demo sample.",
+      "medicalLimitations": "Avoid forceful flexion or lifting heavy objects with affected hand.",
+      "rehabHistory": "Home-guided finger mobility program initiated post-discharge.",
+      "preferredLanguage": "en",
+      "assignedDoctorId": "doc_demo_kavitha",
+      "assignedDoctorName": "Dr. Kavitha Raman (Demo Clinician – Fictional Account)",
+      "updatedAt": "2026-11-25T06:25:03.968Z",
+      "isDemo": true
+    }
+  ],
+  "doctorProfiles": [
+    {
+      "id": "doc_demo_kavitha",
+      "userId": "usr_demo_doctor_kavitha",
+      "fullName": "Dr. Kavitha Raman (Demo Clinician – Fictional Account)",
+      "specialty": "Hand & Upper Limb Rehabilitation Physiotherapy",
+      "clinicName": "REHABMATE Demo Rehabilitation Clinic (Fictional)",
+      "licenseLabel": "FICTIONAL HACKATHON DEMO ACCOUNT",
+      "bio": "Fictional demonstration physiotherapist account for verifying extracted home rehabilitation plans.",
+      "avatarUrl": "/src/assets/images/avatar_doctor_demo_1795673790052.jpg",
+      "isDemo": true
+    }
+  ],
+  "caregiverProfiles": [
+    {
+      "id": "cg_demo_priya",
+      "userId": "usr_demo_caregiver_priya",
+      "fullName": "Priya Kumar (Demo Caregiver – Fictional Account)",
+      "relationship": "Sister / Home Caregiver",
+      "phone": "+91 98400 00002 (Demo)",
+      "email": "priya.demo@rehabmate.example",
+      "isDemo": true
+    }
+  ],
+  "medicalDocuments": [
+    {
+      "id": "doc_sample_ananya_001",
+      "patientId": "pat_demo_rh_001",
+      "uploadedBy": "usr_demo_patient_ananya",
+      "title": "Post-Discharge Hand Physiotherapy Plan (Sample Demo Record)",
+      "category": "Physiotherapy Report",
+      "documentDate": "2026-11-21",
+      "fileName": "demo_ananya_kumar_discharge_note.svg",
+      "mimeType": "image/svg+xml",
+      "fileSize": 3420,
+      "fileUrl": "/api/documents/doc_sample_ananya_001/file",
+      "rawTextContent": "FICTIONAL HACKATHON DEMO DATA – NOT A REAL MEDICAL RECORD OR PRESCRIPTION.\nPatient Name: Ananya Kumar | Age: 28 | Patient ID: RH-DEMO-001\nCondition: Finger stiffness and reduced finger mobility.\nExercises:\n1. Finger Open and Close – 5 repetitions\n2. Finger Spreading and Closing – 5 repetitions\n3. Thumb-to-Fingertip Touch – 1 round\nMedicine Prescription: None included in this sample.",
+      "status": "verified",
+      "isDemo": true,
+      "demoLabel": "FICTIONAL HACKATHON DEMO DATA – NOT A REAL MEDICAL RECORD OR PRESCRIPTION.",
+      "createdAt": "2026-11-21T06:25:03.968Z"
+    }
+  ],
+  "extractedInstructions": [
+    {
+      "id": "ext_sample_ananya_001",
+      "documentId": "doc_sample_ananya_001",
+      "patientId": "pat_demo_rh_001",
+      "patientNameInDoc": "Ananya Kumar",
+      "documentDateInDoc": "2026-11-21",
+      "doctorInstructions": "Perform gentle finger mobility exercises within a pain-free range: Finger Open and Close (5 reps), Finger Spreading and Closing (5 reps), and Thumb-to-Fingertip Touch (1 round).",
+      "exercises": [
+        {
+          "name": "Finger Open and Close",
+          "repetitions": "5 repetitions",
+          "duration": "3 minutes",
+          "frequency": "Twice daily",
+          "uncertain": false,
+          "mappedExerciseType": "finger_open_close"
+        },
+        {
+          "name": "Finger Spreading and Closing",
+          "repetitions": "5 repetitions",
+          "duration": "3 minutes",
+          "frequency": "Twice daily",
+          "uncertain": false,
+          "mappedExerciseType": "finger_spread_close"
+        },
+        {
+          "name": "Thumb-to-Fingertip Touch",
+          "repetitions": "1 round (all 4 fingers)",
+          "duration": "2 minutes",
+          "frequency": "Twice daily",
+          "uncertain": false,
+          "mappedExerciseType": "thumb_fingertip_touch"
+        }
+      ],
+      "medicines": [],
+      "precautions": "Move within comfortable, pain-free range. Stop immediately if sharp pain or swelling occurs.",
+      "restrictions": "Avoid forced stretching or heavy gripping.",
+      "followUpInstructions": "Follow-up physiotherapy review in 7 days.",
+      "uncertainFields": [],
+      "rawOcrText": "FICTIONAL HACKATHON DEMO DATA – NOT A REAL MEDICAL RECORD OR PRESCRIPTION. Patient: Ananya Kumar (RH-DEMO-001), Age 28. Condition: Finger stiffness and reduced finger mobility. Exercises: Finger Open and Close - 5 repetitions; Finger Spreading and Closing - 5 repetitions; Thumb-to-Fingertip Touch - 1 round. No medicine prescription.",
+      "safetyNote": "FICTIONAL HACKATHON DEMO DATA – NOT A REAL MEDICAL RECORD OR PRESCRIPTION.",
+      "aiModel": "demo-seed",
+      "createdAt": "2026-11-21T06:25:03.968Z"
+    }
+  ],
+  "doctorApprovals": [
+    {
+      "id": "apr_demo_001",
+      "documentId": "doc_sample_ananya_001",
+      "instructionId": "ext_sample_ananya_001",
+      "patientId": "pat_demo_rh_001",
+      "doctorId": "doc_demo_kavitha",
+      "doctorName": "Dr. Kavitha Raman (Demo Clinician – Fictional Account)",
+      "decision": "approved",
+      "approvedInstructions": "Approved demo plan: Finger Open and Close (5 reps), Finger Spreading and Closing (5 reps), Thumb-to-Fingertip Touch (1 round). No medicines prescribed.",
+      "changesMade": "Verified all 3 exercises from fictional sample physiotherapy note.",
+      "clinicianNotes": "FICTIONAL HACKATHON DEMO DATA – NOT A REAL MEDICAL RECORD OR PRESCRIPTION.",
+      "precautions": "Stop exercise immediately if pain rises above comfort or swelling appears.",
+      "approvedAt": "2026-11-22T06:25:03.968Z",
+      "revisionHistory": [
+        {
+          "timestamp": "2026-11-21T06:25:03.968Z",
+          "actor": "AI Document Extractor",
+          "action": "Extracted structured instructions",
+          "note": "Identified 3 exercises and 0 medications from sample document."
+        },
+        {
+          "timestamp": "2026-11-22T06:25:03.968Z",
+          "actor": "Dr. Kavitha Raman (Demo Clinician)",
+          "action": "Approved treatment plan",
+          "note": "Activated 3 guided finger exercises for home monitoring."
+        }
+      ]
+    }
+  ],
+  "exercisePlans": [
+    {
+      "id": "plan_demo_open_close",
+      "patientId": "pat_demo_rh_001",
+      "doctorId": "doc_demo_kavitha",
+      "sourceDocumentId": "doc_sample_ananya_001",
+      "title": "Finger Open and Close",
+      "exerciseType": "finger_open_close",
+      "targetReps": 5,
+      "sets": 1,
+      "frequency": "Twice daily",
+      "durationMinutes": 3,
+      "instructions": "Open your palm smoothly until fingers are comfortably extended, then gently close into a relaxed fist.",
+      "precautions": "Keep movement slow and stop if you feel sharp joint pain.",
+      "status": "active",
+      "verifiedByDoctorName": "Dr. Kavitha Raman (Demo Clinician)",
+      "approvedAt": "2026-11-22T06:25:03.968Z",
+      "simplifiedEn": "Slowly open your hand wide like a gentle wave, pause for one second, and softly close your fingers without squeezing tightly. Repeat 5 times.",
+      "simplifiedTa": "உங்கள் உள்ளங்கையை மெதுவாகத் திறந்து விரல்களை நீட்டவும். ஒரு வினாடி நிறுத்தி, வலியின்றி மென்மையாக விரல்களை மடக்கவும். இதை 5 முறை செய்யவும்.",
+      "isDemo": true
+    },
+    {
+      "id": "plan_demo_spread_close",
+      "patientId": "pat_demo_rh_001",
+      "doctorId": "doc_demo_kavitha",
+      "sourceDocumentId": "doc_sample_ananya_001",
+      "title": "Finger Spreading and Closing",
+      "exerciseType": "finger_spread_close",
+      "targetReps": 5,
+      "sets": 1,
+      "frequency": "Twice daily",
+      "durationMinutes": 3,
+      "instructions": "Spread all fingers apart comfortably, hold briefly, then bring fingers smoothly back together.",
+      "precautions": "Avoid forcing finger abduction beyond comfortable mobility.",
+      "status": "active",
+      "verifiedByDoctorName": "Dr. Kavitha Raman (Demo Clinician)",
+      "approvedAt": "2026-11-22T06:25:03.968Z",
+      "simplifiedEn": "Keep your palm facing the camera, gently fan your fingers apart as far as is comfortable, then bring them neatly side-by-side. Repeat 5 times.",
+      "simplifiedTa": "உங்கள் விரல்களை மெதுவாகப் பிரித்து அகற்றவும், பின்னர் சௌகரியமாக மீண்டும் ஒன்றாகச் சேர்க்கவும். இதை 5 முறை செய்யவும்.",
+      "isDemo": true
+    },
+    {
+      "id": "plan_demo_thumb_touch",
+      "patientId": "pat_demo_rh_001",
+      "doctorId": "doc_demo_kavitha",
+      "sourceDocumentId": "doc_sample_ananya_001",
+      "title": "Thumb-to-Fingertip Touch",
+      "exerciseType": "thumb_fingertip_touch",
+      "targetReps": 4,
+      "sets": 1,
+      "frequency": "Twice daily",
+      "durationMinutes": 2,
+      "instructions": "Touch thumb tip sequentially to index, middle, ring, and little fingertips (1 full round = 4 touches).",
+      "precautions": "Release gently between each finger touch without rushing.",
+      "status": "active",
+      "verifiedByDoctorName": "Dr. Kavitha Raman (Demo Clinician)",
+      "approvedAt": "2026-11-22T06:25:03.968Z",
+      "simplifiedEn": "Gently tap your thumb tip to your index finger tip, then middle, ring, and pinky fingers—making a light circle each time for 1 complete round.",
+      "simplifiedTa": "உங்கள் கட்டைவிரல் நுனியை ஆள்காட்டி விரல், நடுவிரல், மோதிர விரல் மற்றும் சுண்டு விரல் நுனிகளில் வரிசையாக மெதுவாகத் தொடவும் (1 சுற்று).",
+      "isDemo": true
+    },
+    {
+      "id": "plan_demo_individual_bend",
+      "patientId": "pat_demo_rh_001",
+      "doctorId": "doc_demo_kavitha",
+      "sourceDocumentId": "doc_sample_ananya_001",
+      "title": "Individual Finger Bending & Straightening",
+      "exerciseType": "individual_finger_bend",
+      "targetReps": 5,
+      "sets": 1,
+      "frequency": "Optional warm-up",
+      "durationMinutes": 3,
+      "instructions": "Bend and straighten the index finger gently while keeping the wrist steady.",
+      "precautions": "Only perform within your comfortable, pain-free flexion arc.",
+      "status": "active",
+      "verifiedByDoctorName": "Dr. Kavitha Raman (Demo Clinician)",
+      "approvedAt": "2026-11-22T06:25:03.968Z",
+      "simplifiedEn": "Hold your hand steady and slowly bend one finger down toward your palm, then straighten it back up comfortably 5 times.",
+      "simplifiedTa": "கையை நிலையாக வைத்து, ஒரு விரலை மட்டும் மெதுவாக உள்ளங்கையை நோக்கி வளைத்து, பின்னர் நேராக்கவும். 5 முறை செய்யவும்.",
+      "isDemo": true
+    }
+  ],
+  "exerciseSessions": [
+    {
+      "id": "ses_demo_001",
+      "patientId": "pat_demo_rh_001",
+      "planId": "plan_demo_open_close",
+      "exerciseType": "finger_open_close",
+      "exerciseName": "Finger Open and Close",
+      "startedAt": "2026-11-23T06:25:03.968Z",
+      "endedAt": "2026-11-23T06:25:03.968Z",
+      "durationSeconds": 112,
+      "targetReps": 5,
+      "completedReps": 5,
+      "validCycles": 5,
+      "accuracySummary": "5/5 smooth full cycles tracked",
+      "status": "completed",
+      "feedbackLog": [
+        "Good movement!",
+        "Repetition completed."
+      ],
+      "handSide": "Right",
+      "avgSpreadRatio": 0.78,
+      "avgFlexionAngle": 158,
+      "createdAt": "2026-11-23T06:25:03.968Z"
+    },
+    {
+      "id": "ses_demo_002",
+      "patientId": "pat_demo_rh_001",
+      "planId": "plan_demo_spread_close",
+      "exerciseType": "finger_spread_close",
+      "exerciseName": "Finger Spreading and Closing",
+      "startedAt": "2026-11-24T06:25:03.968Z",
+      "endedAt": "2026-11-24T06:25:03.968Z",
+      "durationSeconds": 98,
+      "targetReps": 5,
+      "completedReps": 5,
+      "validCycles": 5,
+      "accuracySummary": "5/5 spread cycles tracked",
+      "status": "completed",
+      "feedbackLog": [
+        "Good movement!",
+        "Repetition completed."
+      ],
+      "handSide": "Right",
+      "avgSpreadRatio": 0.84,
+      "avgFlexionAngle": 164,
+      "createdAt": "2026-11-24T06:25:03.968Z"
+    },
+    {
+      "id": "ses_demo_003",
+      "patientId": "pat_demo_rh_001",
+      "planId": "plan_demo_thumb_touch",
+      "exerciseType": "thumb_fingertip_touch",
+      "exerciseName": "Thumb-to-Fingertip Touch",
+      "startedAt": "2026-11-25T06:25:03.968Z",
+      "endedAt": "2026-11-25T06:25:03.968Z",
+      "durationSeconds": 74,
+      "targetReps": 4,
+      "completedReps": 4,
+      "validCycles": 4,
+      "accuracySummary": "1 full round (4 fingertip touches)",
+      "status": "completed",
+      "feedbackLog": [
+        "Index touch detected",
+        "Middle touch detected",
+        "Ring touch detected",
+        "Little touch detected"
+      ],
+      "handSide": "Right",
+      "avgSpreadRatio": 0.72,
+      "avgFlexionAngle": 152,
+      "createdAt": "2026-11-25T06:25:03.968Z"
+    }
+  ],
+  "medicineSchedules": [
+    {
+      "id": "med_3971984f1db6",
+      "patientId": "pat_demo_rh_001",
+      "doctorId": "doc_demo_kavitha",
+      "verifiedByDoctorName": "Doctor Approval Required",
+      "medicineName": "Sample Medicine (DEMO ONLY)",
+      "dosage": "Not specified",
+      "numberOfTablets": "Not specified",
+      "timing": "Awaiting doctor instructions",
+      "frequency": "Awaiting doctor instructions",
+      "startDate": "",
+      "endDate": "",
+      "foodInstruction": "awaiting_doctor",
+      "relatedMeal": "",
+      "specialInstructions": "Doctor Approval Required before activating medicine reminders.",
+      "notes": "Doctor Approval Required",
+      "verified": false,
+      "approvalStatus": "pending_doctor",
+      "isDemoPlaceholder": true,
+      "createdAt": "2026-11-26T07:32:50.739Z"
+    }
+  ],
+  "medicineConfirmations": [],
+  "painReports": [
+    {
+      "id": "pain_demo_001",
+      "patientId": "pat_demo_rh_001",
+      "painLevel": 4,
+      "location": "Right index & middle MCP joints",
+      "timingContext": "before_exercise",
+      "swelling": false,
+      "discomfort": true,
+      "fatigue": false,
+      "difficultyPerforming": true,
+      "comments": "Morning stiffness noted prior to warm-up (Demo log).",
+      "safetyAlertTriggered": false,
+      "createdAt": "2026-11-23T06:25:03.968Z"
+    },
+    {
+      "id": "pain_demo_002",
+      "patientId": "pat_demo_rh_001",
+      "painLevel": 3,
+      "location": "Right finger joints",
+      "timingContext": "after_exercise",
+      "swelling": false,
+      "discomfort": false,
+      "fatigue": false,
+      "difficultyPerforming": false,
+      "comments": "Mobility felt looser after gentle open/close repetitions (Demo log).",
+      "safetyAlertTriggered": false,
+      "createdAt": "2026-11-24T06:25:03.968Z"
+    },
+    {
+      "id": "pain_demo_003",
+      "patientId": "pat_demo_rh_001",
+      "painLevel": 2,
+      "location": "Right hand",
+      "timingContext": "after_exercise",
+      "swelling": false,
+      "discomfort": false,
+      "fatigue": false,
+      "difficultyPerforming": false,
+      "comments": "Completed thumb-to-fingertip round comfortably (Demo log).",
+      "safetyAlertTriggered": false,
+      "createdAt": "2026-11-25T06:25:03.968Z"
+    }
+  ],
+  "appointments": [
+    {
+      "id": "apt_demo_001",
+      "patientId": "pat_demo_rh_001",
+      "doctorId": "doc_demo_kavitha",
+      "doctorName": "Dr. Kavitha Raman (Demo Clinician – Fictional Account)",
+      "title": "Post-Discharge Finger Mobility Follow-Up",
+      "scheduledDate": "2026-11-29",
+      "scheduledTime": "10:30 AM",
+      "locationOrType": "Video & Clinical Review (Demo)",
+      "status": "upcoming",
+      "prepSummaryNotes": "Bring your Digital Recovery Passport summary and latest pain log.",
+      "followUpReminders": [
+        "Review completed Finger Open & Close repetition trend",
+        "Share morning stiffness ratings before/after sessions",
+        "Upload any updated outpatient physiotherapy notes"
+      ],
+      "createdAt": "2026-11-22T06:25:03.968Z"
+    }
+  ],
+  "caregiverAccess": [
+    {
+      "id": "cga_demo_001",
+      "patientId": "pat_demo_rh_001",
+      "caregiverEmail": "priya.demo@rehabmate.example",
+      "caregiverUserId": "usr_demo_caregiver_priya",
+      "caregiverName": "Priya Kumar (Demo Caregiver)",
+      "relationship": "Sister",
+      "permissions": {
+        "viewExercises": true,
+        "viewMedicines": true,
+        "viewPain": true,
+        "viewAppointments": true,
+        "viewAnalytics": true
+      },
+      "status": "active",
+      "createdAt": "2026-11-21T06:25:03.968Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "not_d6a26f429311",
+      "userId": "usr_demo_patient_ananya",
+      "type": "medicine",
+      "title": "Medicine Schedule Approved",
+      "message": "Dr. Kavitha Raman (Demo Clinician – Fictional Account) approved \"Verified Test Supplement\" (500 mg) at 1:30 PM.",
+      "read": false,
+      "createdAt": "2026-11-26T07:33:14.549Z",
+      "linkPage": "medicine-reminders"
+    },
+    {
+      "id": "not_a9e1f3d2bf64",
+      "userId": "usr_demo_patient_ananya",
+      "type": "medicine",
+      "title": "Doctor Approved New Medicine Reminder",
+      "message": "Dr. Kavitha Raman (Demo Clinician – Fictional Account) approved \"Verified Test Supplement\" (500 mg) at 7:30 AM.",
+      "read": false,
+      "createdAt": "2026-11-26T07:33:14.546Z",
+      "linkPage": "medicine-reminders"
+    },
+    {
+      "id": "not_demo_001",
+      "userId": "usr_demo_patient_ananya",
+      "type": "approval",
+      "title": "Exercise Plan Verified by Demo Clinician",
+      "message": "Dr. Kavitha Raman approved your 3 sample finger rehabilitation exercises from your discharge note.",
+      "read": false,
+      "createdAt": "2026-11-22T06:25:03.968Z",
+      "linkPage": "exercise-plan"
+    },
+    {
+      "id": "not_demo_002",
+      "userId": "usr_demo_patient_ananya",
+      "type": "appointment",
+      "title": "Upcoming Follow-Up Review",
+      "message": "Post-Discharge Finger Mobility Follow-Up is scheduled in 3 days at 10:30 AM.",
+      "read": false,
+      "createdAt": "2026-11-25T06:25:03.968Z",
+      "linkPage": "appointments"
+    }
+  ],
+  "gapLogs": [
+    {
+      "id": "gap_demo_001",
+      "patientId": "pat_demo_rh_001",
+      "missedItemType": "exercise",
+      "missedItemTitle": "Evening Finger Spreading & Closing",
+      "missedDate": "2026-11-24",
+      "reason": "Tired",
+      "note": "Long workday; shifted evening session to next morning.",
+      "suggestedReminderTime": "09:00 AM",
+      "createdAt": "2026-11-24T06:25:03.968Z"
+    }
+  ],
+  "passportShares": [],
+  "foodSchedules": [
+    {
+      "id": "food_cd2d6e03b243",
+      "patientId": "pat_demo_rh_001",
+      "mealName": "Wake-up water",
+      "scheduledTime": "6:30 AM",
+      "reminderMessage": "Drink a glass of water",
+      "active": true,
+      "isDemoDefault": true,
+      "createdAt": "2026-11-26T08:47:24.358Z"
+    },
+    {
+      "id": "food_e15e8155ced5",
+      "patientId": "pat_demo_rh_001",
+      "mealName": "Breakfast",
+      "scheduledTime": "8:00 AM",
+      "reminderMessage": "Time for breakfast",
+      "active": true,
+      "isDemoDefault": true,
+      "createdAt": "2026-11-26T08:47:24.358Z"
+    },
+    {
+      "id": "food_dd270e7626d6",
+      "patientId": "pat_demo_rh_001",
+      "mealName": "Mid-morning snack",
+      "scheduledTime": "10:30 AM",
+      "reminderMessage": "Have a healthy snack",
+      "active": true,
+      "isDemoDefault": true,
+      "createdAt": "2026-11-26T08:47:24.358Z"
+    },
+    {
+      "id": "food_55daefcd4bce",
+      "patientId": "pat_demo_rh_001",
+      "mealName": "Lunch",
+      "scheduledTime": "1:00 PM",
+      "reminderMessage": "Time for lunch",
+      "active": true,
+      "isDemoDefault": true,
+      "createdAt": "2026-11-26T08:47:24.358Z"
+    },
+    {
+      "id": "food_d86597327f79",
+      "patientId": "pat_demo_rh_001",
+      "mealName": "Evening snack",
+      "scheduledTime": "4:30 PM",
+      "reminderMessage": "Have an evening snack",
+      "active": true,
+      "isDemoDefault": true,
+      "createdAt": "2026-11-26T08:47:24.358Z"
+    },
+    {
+      "id": "food_ff55fe9a29c3",
+      "patientId": "pat_demo_rh_001",
+      "mealName": "Dinner",
+      "scheduledTime": "7:30 PM",
+      "reminderMessage": "Time for dinner",
+      "active": true,
+      "isDemoDefault": true,
+      "createdAt": "2026-11-26T08:47:24.358Z"
+    },
+    {
+      "id": "food_49674f4a3951",
+      "patientId": "pat_demo_rh_001",
+      "mealName": "Bedtime",
+      "scheduledTime": "9:30 PM",
+      "reminderMessage": "Prepare for sleep",
+      "active": true,
+      "isDemoDefault": true,
+      "createdAt": "2026-11-26T08:47:24.358Z"
+    }
+  ],
+  "foodConfirmations": [
+    {
+      "id": "fcf_78c3a0907811",
+      "foodScheduleId": "food_7d15515b28ab",
+      "patientId": "pat_demo_rh_001",
+      "mealName": "Midday Hydration",
+      "reminderMessage": "Drink water after hand exercises",
+      "reminderDate": "2026-11-26",
+      "scheduledTime": "11:30 AM",
+      "status": "completed",
+      "confirmedAt": "2026-11-26T08:47:24.350Z",
+      "reason": ""
+    },
+    {
+      "id": "fcf_2432c7d87346",
+      "foodScheduleId": "food_cd2d6e03b243",
+      "patientId": "pat_demo_rh_001",
+      "mealName": "Wake-up water",
+      "reminderMessage": "Drink a glass of water",
+      "reminderDate": "2026-11-26",
+      "scheduledTime": "6:30 AM",
+      "status": "pending"
+    },
+    {
+      "id": "fcf_2502939111e4",
+      "foodScheduleId": "food_e15e8155ced5",
+      "patientId": "pat_demo_rh_001",
+      "mealName": "Breakfast",
+      "reminderMessage": "Time for breakfast",
+      "reminderDate": "2026-11-26",
+      "scheduledTime": "8:00 AM",
+      "status": "pending"
+    },
+    {
+      "id": "fcf_417126ea35ea",
+      "foodScheduleId": "food_dd270e7626d6",
+      "patientId": "pat_demo_rh_001",
+      "mealName": "Mid-morning snack",
+      "reminderMessage": "Have a healthy snack",
+      "reminderDate": "2026-11-26",
+      "scheduledTime": "10:30 AM",
+      "status": "pending"
+    },
+    {
+      "id": "fcf_57e657926610",
+      "foodScheduleId": "food_55daefcd4bce",
+      "patientId": "pat_demo_rh_001",
+      "mealName": "Lunch",
+      "reminderMessage": "Time for lunch",
+      "reminderDate": "2026-11-26",
+      "scheduledTime": "1:00 PM",
+      "status": "pending"
+    },
+    {
+      "id": "fcf_e187135a5d19",
+      "foodScheduleId": "food_d86597327f79",
+      "patientId": "pat_demo_rh_001",
+      "mealName": "Evening snack",
+      "reminderMessage": "Have an evening snack",
+      "reminderDate": "2026-11-26",
+      "scheduledTime": "4:30 PM",
+      "status": "pending"
+    },
+    {
+      "id": "fcf_d408072f27da",
+      "foodScheduleId": "food_ff55fe9a29c3",
+      "patientId": "pat_demo_rh_001",
+      "mealName": "Dinner",
+      "reminderMessage": "Time for dinner",
+      "reminderDate": "2026-11-26",
+      "scheduledTime": "7:30 PM",
+      "status": "pending"
+    },
+    {
+      "id": "fcf_338ee44f7128",
+      "foodScheduleId": "food_49674f4a3951",
+      "patientId": "pat_demo_rh_001",
+      "mealName": "Bedtime",
+      "reminderMessage": "Prepare for sleep",
+      "reminderDate": "2026-11-26",
+      "scheduledTime": "9:30 PM",
+      "status": "pending"
+    }
+  ],
+  "exerciseVideos": {}
+}

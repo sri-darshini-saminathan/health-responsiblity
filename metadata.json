@@ -1,0 +1,6 @@
+{
+  "name": "REHABMATE",
+  "description": "Your Recovery, Guided. Your Progress, Monitored. An AI-powered post-hospital recovery and rehabilitation monitoring platform.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
